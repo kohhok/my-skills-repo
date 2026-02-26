@@ -1,0 +1,4 @@
+interface:
+  display_name: "Java Code Standards"
+  short_description: "Lookup-first Java team standards with rules, examples, and forbidden items."
+  default_prompt: "Use lookup-first routing and references to answer Java coding规范 questions with rule+example+forbidden items."
