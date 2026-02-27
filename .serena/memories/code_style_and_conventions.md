@@ -1,0 +1,1 @@
+Code style: no project-specific Python conventions found. Only a placeholder function in `main.py`. Documentation file `doc/dev_java代码规范内容.md` defines extensive Java team coding standards (naming, formatting, comments, structure, git, testing). If working on Java-related skills, follow those rules. Otherwise, ask user for preferred Python style (type hints, docstrings, linting).

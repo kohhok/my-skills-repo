@@ -1,0 +1,1 @@
+Project purpose: Minimal repo likely used to host skills content; currently contains a single skill spec document for Java team coding standards and a placeholder `main.py` to enable Serena activation. Tech stack: Python placeholder only; documentation in Markdown. Status: no runnable app or package structure found. OS: Darwin.

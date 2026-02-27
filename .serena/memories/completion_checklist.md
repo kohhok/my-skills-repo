@@ -1,0 +1,1 @@
+Completion steps: No test, lint, or format commands defined in this repo. Confirm with user if any should be run. If modifying skill docs, ensure content is consistent and updated.

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Python Code Standards"
+  short_description: "Lookup-first Python team standards with rules and examples."
+  default_prompt: "Use lookup-first routing and references to answer Python coding规范 questions with rule+example+forbidden items."
